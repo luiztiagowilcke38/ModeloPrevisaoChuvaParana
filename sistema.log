@@ -1,0 +1,24 @@
+2026-02-13 18:07:56 | MunicipiosParana               | INFO     | Base de 35 municípios principais do Paraná carregada
+2026-02-13 18:07:56 | MunicipiosParana               | INFO     | Base completa gerada com 399 municípios do Paraná
+2026-02-13 18:08:14 | MunicipiosParana               | INFO     | Base de 35 municípios principais do Paraná carregada
+2026-02-13 18:08:14 | MunicipiosParana               | INFO     | Base completa gerada com 399 municípios do Paraná
+2026-02-13 18:08:14 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/mapas/01_mapa_precipitacao_media.png
+2026-02-13 18:08:14 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/mapas/02_mapa_anomalias.png
+2026-02-13 18:08:15 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/mapas/03_campo_vento.png
+2026-02-13 18:08:15 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/mapas/04_mapa_temperatura.png
+2026-02-13 18:08:15 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/mapas/05_mapa_elevacao.png
+2026-02-13 18:08:15 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/temporais/06_serie_precipitacao.png
+2026-02-13 18:08:16 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/temporais/07_decomposicao_sazonal.png
+2026-02-13 18:08:16 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/temporais/08_ciclo_anual.png
+2026-02-13 18:08:16 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/temporais/09_climatologia.png
+2026-02-13 18:08:16 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/temporais/10_acf_pacf.png
+2026-02-13 18:08:17 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/estatisticos/11_distribuicao_precipitacao.png
+2026-02-13 18:08:17 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/estatisticos/12_qqplot.png
+2026-02-13 18:08:17 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/estatisticos/13_valores_extremos.png
+2026-02-13 18:08:17 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/estatisticos/14_posterior_bayesiano.png
+2026-02-13 18:08:18 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/estatisticos/15_wavelet.png
+2026-02-13 18:08:18 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/modelos/16_comparacao_modelos.png
+2026-02-13 18:08:18 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/modelos/17_previsao_serie.png
+2026-02-13 18:08:18 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/modelos/18_scatter_obs_prev.png
+2026-02-13 18:08:18 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/modelos/19_importancia_features.png
+2026-02-13 18:08:19 | GeradorGraficosBase            | INFO     | Gráfico salvo: /home/luiztiagow1987/Área de trabalho/ModeloPrevisaoChuvaParana/graficos/modelos/20_previsao_municipios.png
